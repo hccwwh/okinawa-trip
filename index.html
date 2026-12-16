@@ -163,10 +163,8 @@
     <header class="relative bg-gradient-to-br from-[#FFFDF9] via-oatmeal/80 to-roseSoft/40 rounded-[2rem] p-6 sm:p-10 border border-champagne/40 shadow-soft overflow-hidden mb-6">
       <!-- 右上角精緻聖誕松枝與漿果裝飾 SVG -->
       <svg class="absolute -top-4 -right-4 w-40 h-40 sm:w-52 sm:h-52 opacity-80 pointer-events-none" viewBox="0 0 200 200" fill="none">
-        <!-- 松枝曲線 -->
         <path d="M190 10 C150 30, 120 70, 95 110" stroke="#8FA394" stroke-width="3" stroke-linecap="round"/>
         <path d="M170 22 L155 12 M162 28 L175 40 M148 40 L132 32 M140 48 L152 62 M125 65 L110 58 M118 75 L130 88 M105 90 L90 85" stroke="#8FA394" stroke-width="2.2" stroke-linecap="round"/>
-        <!-- 香檳金星星與鈴鐺 -->
         <circle cx="152" cy="42" r="5.5" fill="#D88A8A"/>
         <circle cx="163" cy="50" r="4.5" fill="#C97A7E"/>
         <circle cx="144" cy="54" r="4" fill="#D4AF7A"/>
@@ -223,7 +221,7 @@
             <div>
               <div class="text-xs text-cocoaLight font-medium">家庭識別（訂房／登機核對）</div>
               <div class="font-serif font-bold text-cocoa text-lg sm:text-xl tracking-wide mt-0.5">
-                WU Una / CHEN*2
+                WU WANHUA / CHEN HUNGYI
               </div>
             </div>
           </div>
@@ -258,6 +256,50 @@
     <!-- 分頁一：總覽與行李 (Overview & Luggage)     -->
     <!-- ========================================== -->
     <section id="section-overview" class="tab-section space-y-6">
+
+      <!-- 航班資訊（星宇航空 STARLUX） -->
+      <div class="bg-white/90 rounded-3xl p-6 sm:p-8 border border-oatmealDark shadow-card">
+        <div class="flex items-center justify-between flex-wrap gap-2 border-b border-oatmeal pb-4 mb-5">
+          <div class="flex items-center gap-3">
+            <span class="w-10 h-10 rounded-2xl bg-champagneSoft text-[#A8834B] flex items-center justify-center text-xl">🛫</span>
+            <div>
+              <h2 class="font-rounded text-xl sm:text-2xl font-bold text-cocoa">航班起降時間（星宇航空 STARLUX）</h2>
+              <p class="text-xs text-cocoaLight">台中 RMQ ⇄ 那霸 OKA 往返航班核對</p>
+            </div>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-sageSoft text-sageDeep text-xs font-bold">
+            JX302 / JX303
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+          <div class="bg-cream rounded-2xl p-4 sm:p-5 border border-oatmealDark/80 space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-0.5 rounded-full bg-roseSoft text-roseDeep text-xs font-bold">去程・12/17（週四）</span>
+              <span class="font-serif font-bold text-cocoa text-sm">JX302</span>
+            </div>
+            <div class="font-rounded text-lg sm:text-xl font-bold text-cocoa pt-1">
+              台中（RMQ）<span class="text-roseDeep">15:20</span> ➔ 那霸（OKA）<span class="text-sageDeep">17:50</span>
+            </div>
+            <p class="text-xs text-cocoaLight">傍晚抵達那霸機場，搭單軌進市區與辦理入住。</p>
+          </div>
+
+          <div class="bg-cream rounded-2xl p-4 sm:p-5 border border-oatmealDark/80 space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-0.5 rounded-full bg-sageSoft text-sageDeep text-xs font-bold">回程・12/22（週二）</span>
+              <span class="font-serif font-bold text-cocoa text-sm">JX303</span>
+            </div>
+            <div class="font-rounded text-lg sm:text-xl font-bold text-cocoa pt-1">
+              那霸（OKA）<span class="text-roseDeep">16:45</span> ➔ 台中（RMQ）<span class="text-sageDeep">17:35</span>
+            </div>
+            <p class="text-xs text-cocoaLight">下午起飛，上午安排達摩寺或小祿站補貨後再前往機場。</p>
+          </div>
+        </div>
+
+        <div class="p-3.5 rounded-2xl bg-champagneSoft/60 border border-champagne/40 text-xs sm:text-sm text-cocoa">
+          <strong>登機提醒：</strong>建議提前 2～2.5 小時抵達機場辦理報到與託運；經濟艙託運單件上限 23kg，回程請再次確認重量與液體／易碎品收納。
+        </div>
+      </div>
       
       <!-- 住宿與交通核心 -->
       <div class="bg-white/90 rounded-3xl p-6 sm:p-8 border border-oatmealDark shadow-card">
@@ -279,7 +321,7 @@
           <div class="bg-cream rounded-2xl p-5 border border-oatmealDark/80 space-y-3">
             <div class="flex items-start justify-between gap-2">
               <div>
-                <span class="text-xs font-bold text-roseDeep uppercase tracking-wider">5 Nights Stay</span>
+                <span class="text-xs font-bold text-roseDeep uppercase tracking-wider">5 Nights Stay（12/17–12/22）</span>
                 <h3 class="font-rounded text-lg font-bold text-cocoa mt-0.5">Hotel Tenshi-Kan Kumoji</h3>
                 <p class="text-sm text-cocoaLight">ホテル天使館 久茂地</p>
               </div>
@@ -301,6 +343,15 @@
                 <span class="text-champagne shrink-0">🧺</span>
                 <span><strong>貼心設備：</strong>附廚房 ／ 電鍋 ／ 洗衣機（親子長住超方便！）</span>
               </p>
+              <div class="bg-roseSoft/55 rounded-xl p-3 border border-roseDust/30 space-y-1.5 text-xs sm:text-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <span><strong>🔑 自助入住：</strong>12/17（四）<strong>15:00</strong> 起，大門密碼 <strong class="text-roseDeep">4910</strong></span>
+                  <button onclick="copyText('4910', '已複製大門密碼：4910')" class="px-2 py-0.5 rounded-lg bg-white hover:bg-roseDust hover:text-white text-roseDeep font-bold text-xs transition shrink-0">
+                    複製密碼
+                  </button>
+                </div>
+                <p class="text-cocoa"><strong>📱 核對憑證：</strong>請備妥<strong>線上入住 QR Code</strong>；退房請於 <strong>12/22（二）11:00 前</strong>完成。</p>
+              </div>
             </div>
           </div>
 
@@ -413,7 +464,7 @@
           <div class="flex items-center gap-3">
             <span class="px-3.5 py-1.5 rounded-2xl bg-roseDust text-white font-serif font-bold text-lg">Day 1</span>
             <div>
-              <span class="text-xs font-bold text-roseDeep">12/17（週四）傍晚抵達</span>
+              <span class="text-xs font-bold text-roseDeep">12/17（週四）15:20 起飛・17:50 抵達那霸</span>
               <h3 class="font-rounded text-lg sm:text-xl font-bold text-cocoa">單軌進市區 ＋ 藥妝暖身</h3>
             </div>
           </div>
@@ -422,7 +473,7 @@
         <div class="space-y-3 text-sm sm:text-base leading-relaxed">
           <div class="flex items-start gap-3">
             <span class="px-2 py-0.5 rounded-lg bg-sageSoft text-sageDeep text-xs font-bold mt-1 shrink-0">交通</span>
-            <p>那霸機場 ➔ 搭單軌電車至<strong>「縣廳前站」</strong>（約 13 分鐘）➔ 步行 3～5 分鐘入住 <strong>Hotel Tenshi-Kan Kumoji</strong>。</p>
+            <p>星宇 JX302 預計 <strong>17:50</strong> 抵達那霸機場 ➔ 搭單軌電車至<strong>「縣廳前站」</strong>（約 13 分鐘）➔ 步行 3～5 分鐘入住 <strong>Hotel Tenshi-Kan Kumoji</strong>（15:00 起自助入住，準備線上入住 QR Code 與大門密碼 <strong>4910</strong>）。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="px-2 py-0.5 rounded-lg bg-roseSoft text-roseDeep text-xs font-bold mt-1 shrink-0">晚上採購</span>
@@ -449,7 +500,6 @@
             <p>全日以步行串聯為主，從飯店出發步行約 <strong>5～12 分鐘</strong>即可輕鬆走遍國際通、平和通與浮島通。</p>
           </div>
 
-          <!-- 上午手作 DIY 店家資訊 -->
           <div class="bg-cream rounded-2xl p-4 border border-champagne/45 space-y-2.5 text-sm">
             <div class="font-rounded font-bold text-cocoa flex items-center gap-1.5">
               <span>🎨</span>
@@ -518,7 +568,7 @@
                 📮 <strong>週六郵局貼心提醒：</strong>久米郵局一般窗口週六休息，若需人工蓋「波上宮風景印」可改至<strong>那霸中央郵便局</strong>（ゆうゆう窓口 週六 09:00–15:00，建議先電話或官網確認風景印受理時段）；若僅一般寄回台灣，貼好 100 日圓郵票投入郵局外或國際通紅色郵筒即可！
               </p>
               <button onclick="switchTab('japanese')" class="no-print mt-1.5 inline-flex items-center gap-1 text-xs font-bold text-sageDeep hover:underline">
-                👉 點此開啟「郵局風景印手指日文卡」
+                👉 點此開啟「郵局風景印手指日文卡＆風景戳分析」
               </button>
             </div>
           </div>
@@ -559,7 +609,6 @@
             </div>
           </div>
 
-          <!-- 晚上回市區外食餐廳資訊 -->
           <div class="bg-cream rounded-2xl p-4 border border-sage/35 space-y-2 text-sm">
             <div class="flex items-center justify-between flex-wrap gap-2">
               <span class="font-rounded font-bold text-sageDeep">🍽️ 晚上回市區外食推薦（蛋奶素／不吃五辛友善）：</span>
@@ -631,7 +680,7 @@
           <div class="flex items-center gap-3">
             <span class="px-3.5 py-1.5 rounded-2xl bg-sage text-white font-serif font-bold text-lg">Day 6</span>
             <div>
-              <span class="text-xs font-bold text-sageDeep">12/22（週二）11:00 前退房</span>
+              <span class="text-xs font-bold text-sageDeep">12/22（週二）11:00 前退房・16:45 起飛（17:35 抵台中）</span>
               <h3 class="font-rounded text-lg sm:text-xl font-bold text-cocoa">上午達摩寺散步（或小祿站補貨）➔ 那霸機場返程</h3>
             </div>
           </div>
@@ -654,602 +703,4 @@
           </div>
 
           <div class="flex items-start gap-3">
-            <span class="px-2 py-0.5 rounded-lg bg-roseSoft text-roseDeep text-xs font-bold mt-1 shrink-0">前往機場</span>
-            <p>從「縣廳前站」（車程約 13 分鐘）或「小祿站」（僅 2 站、約 5 分鐘）搭單軌電車直達<strong>「那霸機場站」</strong>，於國內線航廈買 <strong>35 COFFEE</strong> 等最後伴手禮並辦理星宇航空託運（再次確認單件行李嚴格 ≤ 23kg！）。</p>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- 分頁三：手指日文卡 (Japanese Pointing Cards) -->
-    <!-- ========================================== -->
-    <section id="section-japanese" class="tab-section hidden space-y-6">
-      
-      <div class="bg-sageSoft/60 border border-sage/30 rounded-2xl p-4 text-sm text-cocoa flex items-center gap-3">
-        <span class="text-xl">💡</span>
-        <span>點擊卡片上的<strong>「🔍 全螢幕大字出示」</strong>，手機會切換為高對比大字模式，直接遞給日本餐廳店員或郵局局員看即可！</span>
-      </div>
-
-      <!-- 卡片 A：蛋奶素（含不吃五辛） -->
-      <div class="bg-white/95 rounded-3xl p-6 sm:p-8 border border-roseDust/40 shadow-card">
-        <div class="flex items-center justify-between flex-wrap gap-3 pb-4 mb-5 border-b border-oatmeal">
-          <div class="flex items-center gap-3">
-            <span class="w-10 h-10 rounded-2xl bg-sageSoft text-sageDeep flex items-center justify-center text-xl">🥗</span>
-            <div>
-              <h2 class="font-rounded text-xl font-bold text-cocoa">蛋奶素（含不吃五辛）店員出示日文卡</h2>
-              <p class="text-xs text-cocoaLight">點餐前出示確認，排除肉類、海鮮、柴魚／魚高湯及蔥蒜五辛</p>
-            </div>
-          </div>
-          <div class="flex gap-2">
-            <button onclick="copyText(jpTexts.vegetarian.jp, '已複製蛋奶素日文')" class="px-3.5 py-2 rounded-xl bg-oatmeal hover:bg-oatmealDark text-cocoa text-xs sm:text-sm font-bold transition">
-              📋 複製日文
-            </button>
-            <button onclick="openModal('vegetarian')" class="px-4 py-2 rounded-xl bg-roseDust hover:bg-roseDeep text-white text-xs sm:text-sm font-bold shadow-sm transition">
-              🔍 全螢幕大字出示
-            </button>
-          </div>
-        </div>
-
-        <div class="bg-cream rounded-2xl p-5 border border-oatmealDark mb-4">
-          <p class="text-lg sm:text-xl font-bold text-cocoa leading-relaxed select-all">
-            すみません。私たちは卵（たまご）・乳製品（チーズ・牛乳・バター）は食べられるベジタリアン（蛋奶素）です。お肉・お魚・魚介類、および肉エキス・魚だし（鰹だし・いりこだし）、五辛（ねぎ・玉ねぎ・にんにく・にら・らっきょう）は食べられません。対応できるメニューはありますか？
-          </p>
-        </div>
-
-        <div class="bg-oatmeal/50 rounded-2xl p-4 text-sm text-cocoaLight leading-relaxed">
-          <strong class="text-cocoa">中文對照：</strong>不好意思，我們是可吃蛋與乳製品的蛋奶素食者，不吃肉類、魚類海鮮、肉汁萃取、柴魚／魚高湯，也不吃五辛（蔥、洋蔥、蒜、韭菜、蕗蕎），請問有可供應的餐點嗎？
-        </div>
-      </div>
-
-      <!-- 卡片 B：那霸久米郵局＆波上宮風景印 -->
-      <div class="bg-white/95 rounded-3xl p-6 sm:p-8 border border-champagne/50 shadow-card space-y-6">
-        <div class="flex items-center gap-3 pb-4 border-b border-oatmeal">
-          <span class="w-10 h-10 rounded-2xl bg-roseSoft text-roseDeep flex items-center justify-center text-xl">📮</span>
-          <div>
-            <h2 class="font-rounded text-xl font-bold text-cocoa">那霸久米郵局 ＆ 波上宮風景印「手指日文卡」</h2>
-            <p class="text-xs text-cocoaLight">地點：那覇久米郵便局（那覇市久米 2-21-15，營業時間 09:00–17:00）</p>
-          </div>
-        </div>
-
-        <!-- 明信片書寫小教學 -->
-        <div class="bg-champagneSoft/70 rounded-2xl p-4 border border-champagne/40 text-sm space-y-1.5">
-          <div class="font-rounded font-bold text-[#8A652E] flex items-center gap-1.5">
-            <span>✉️</span>
-            <span>寄回台灣明信片寫法指南：</span>
-          </div>
-          <p class="text-cocoa leading-relaxed">
-            右上角貼 <strong>100 日圓郵票</strong>、下方寫 <code class="px-1.5 py-0.5 bg-white rounded font-bold text-roseDeep">AIR MAIL</code>，台灣地址最前面加上 <code class="px-1.5 py-0.5 bg-white rounded font-bold text-sageDeep">TO: TAIWAN</code>，後面直接寫<strong>台灣郵遞區號＋中文地址＋收件人姓名</strong>即可！
-          </p>
-        </div>
-
-        <!-- 句型 1 -->
-        <div class="bg-cream rounded-2xl p-5 border border-oatmealDark space-y-3">
-          <div class="flex items-center justify-between flex-wrap gap-2">
-            <span class="font-rounded font-bold text-roseDeep text-base">① 買沖繩限定明信片 ＋ 100日圓國際郵票（寄台灣）</span>
-            <div class="flex gap-2">
-              <button onclick="copyText(jpTexts.postBuy.jp, '已複製購買明信片日文')" class="px-3 py-1.5 rounded-xl bg-white hover:bg-oatmeal text-cocoa text-xs font-bold border border-oatmealDark transition">複製</button>
-              <button onclick="openModal('postBuy')" class="px-3.5 py-1.5 rounded-xl bg-sage hover:bg-sageDeep text-white text-xs font-bold transition">🔍 大字出示</button>
-            </div>
-          </div>
-          <p class="text-base sm:text-lg font-bold text-cocoa leading-relaxed select-all">
-            すみません、沖縄限定のポストカード（ご当地フォルムカードなど）を買いたいです。あと、台湾へハガキを送りたいので、100円分の切手もください。
-          </p>
-        </div>
-
-        <!-- 句型 2 -->
-        <div class="bg-cream rounded-2xl p-5 border border-oatmealDark space-y-3">
-          <div class="flex items-center justify-between flex-wrap gap-2">
-            <span class="font-rounded font-bold text-sageDeep text-base">② 請局員蓋「波上宮風景印」再寄回台灣</span>
-            <div class="flex gap-2">
-              <button onclick="copyText(jpTexts.postSend.jp, '已複製蓋風景印寄出日文')" class="px-3 py-1.5 rounded-xl bg-white hover:bg-oatmeal text-cocoa text-xs font-bold border border-oatmealDark transition">複製</button>
-              <button onclick="openModal('postSend')" class="px-3.5 py-1.5 rounded-xl bg-roseDust hover:bg-roseDeep text-white text-xs font-bold transition">🔍 大字出示</button>
-            </div>
-          </div>
-          <p class="text-base sm:text-lg font-bold text-cocoa leading-relaxed select-all">
-            このハガキを台湾へ送りたいです。「波上宮の風景印（記念消印）」を押してから発送していただけますか？
-          </p>
-        </div>
-
-        <!-- 句型 3 -->
-        <div class="bg-cream rounded-2xl p-5 border border-oatmealDark space-y-3">
-          <div class="flex items-center justify-between flex-wrap gap-2">
-            <span class="font-rounded font-bold text-[#9A743B] text-base">③ 只想蓋「風景印」帶回台灣紀念（不寄出，需貼 85 日圓以上郵票）</span>
-            <div class="flex gap-2">
-              <button onclick="copyText(jpTexts.postKeep.jp, '已複製紀念風景印日文')" class="px-3 py-1.5 rounded-xl bg-white hover:bg-oatmeal text-cocoa text-xs font-bold border border-oatmealDark transition">複製</button>
-              <button onclick="openModal('postKeep')" class="px-3.5 py-1.5 rounded-xl bg-sage hover:bg-sageDeep text-white text-xs font-bold transition">🔍 大字出示</button>
-            </div>
-          </div>
-          <p class="text-base sm:text-lg font-bold text-cocoa leading-relaxed select-all">
-            記念に持ち帰りたいので、このカードに「風景印」を押していただけますか？（85円以上の切手は貼ってあります）
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- 分頁四：採購清單 & 勾選器 (Shopping Checklist) -->
-    <!-- ========================================== -->
-    <section id="section-shopping" class="tab-section hidden space-y-6">
-      
-      <!-- 頂部進度與退稅小抄橫幅 -->
-      <div class="bg-white/95 rounded-3xl p-5 sm:p-6 border border-oatmealDark shadow-card space-y-4">
-        <div class="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <h2 class="font-rounded text-xl font-bold text-cocoa flex items-center gap-2">
-              <span>🎁</span>
-              <span>互動式採購清單＆比價勾選器</span>
-            </h2>
-            <p class="text-xs text-cocoaLight mt-0.5">勾選狀態會自動儲存在您的手機瀏覽器中，隨時查看已買進度！</p>
-          </div>
-          <div class="flex items-center gap-3">
-            <span id="progress-text" class="font-rounded font-bold text-sageDeep text-sm sm:text-base">已完成 0 / 0 項</span>
-            <button onclick="resetChecklist()" class="no-print px-3 py-1.5 rounded-xl bg-oatmeal hover:bg-roseSoft text-cocoaLight hover:text-roseDeep text-xs font-medium transition">
-              重設勾選
-            </button>
-          </div>
-        </div>
-
-        <!-- 進度條 -->
-        <div class="w-full h-3 bg-oatmeal rounded-full overflow-hidden">
-          <div id="progress-bar" class="h-full bg-gradient-to-r from-roseDust to-sage transition-all duration-500 rounded-full" style="width: 0%"></div>
-        </div>
-
-        <!-- 退稅與補充包日文提醒 -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1 text-xs sm:text-sm">
-          <div class="bg-roseSoft/55 rounded-2xl p-3.5 border border-roseDust/30 flex items-center justify-between">
-            <span><strong>免稅門檻：</strong>單店買滿 <strong>5,000 日圓（未稅）</strong>可辦退稅</span>
-            <span class="px-2 py-0.5 rounded bg-white text-roseDeep font-bold text-xs">TAX FREE</span>
-          </div>
-          <div class="bg-sageSoft/60 rounded-2xl p-3.5 border border-sage/30 flex items-center justify-between">
-            <span><strong>補充包日文：</strong><code class="font-bold text-sageDeep">つめかえ用</code> / <code class="font-bold text-sageDeep">詰め替え</code></span>
-            <button onclick="copyText('つめかえ用', '已複製補充包日文：つめかえ用')" class="px-2.5 py-1 rounded-lg bg-white hover:bg-sage hover:text-white text-sageDeep font-bold text-xs transition">複製</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- 動態生成的採購分類清單容器 -->
-      <div id="shopping-categories-container" class="space-y-6"></div>
-
-    </section>
-
-    <!-- 頁尾祝福 -->
-    <footer class="mt-12 text-center text-xs sm:text-sm text-cocoaLight space-y-1.5">
-      <div class="inline-flex items-center gap-2 text-roseDeep font-serif italic text-base">
-        <span>❄</span>
-        <span>Merry Christmas &amp; Happy Family Trip in Okinawa</span>
-        <span>❄</span>
-      </div>
-      <p>Una & BOBO & CHEN 親子溫馨聖誕手冊 ・ 祝旅途平安順心、滿載而歸 </p>
-    </footer>
-
-  </div>
-
-  <!-- JavaScript 互動邏輯 -->
-  <script>
-    // ==========================================
-    // 1. 日文卡片資料庫
-    // ==========================================
-    const jpTexts = {
-      vegetarian: {
-        title: '🥗 蛋奶素（含不吃五辛）店員出示日文卡',
-        jp: 'すみません。私たちは卵（たまご）・乳製品（チーズ・牛乳・バター）は食べられるベジタリアン（蛋奶素）です。お肉・お魚・魚介類、および肉エキス・魚だし（鰹だし・いりこだし）、五辛（ねぎ・玉ねぎ・にんにく・にら・らっきょう）は食べられません。対応できるメニューはありますか？',
-        zh: '不好意思，我們是可吃蛋與乳製品的蛋奶素食者，不吃肉類、魚類海鮮、肉汁萃取、柴魚／魚高湯，也不吃五辛（蔥、洋蔥、蒜、韭菜、蕗蕎），請問有可供應的餐點嗎？'
-      },
-      postBuy: {
-        title: '📮 買沖繩限定明信片 ＋ 100円國際郵票',
-        jp: 'すみません、沖縄限定のポストカード（ご当地フォルムカードなど）を買いたいです。あと、台湾へハガキを送りたいので、100円分の切手もください。',
-        zh: '不好意思，我想買沖繩限定的明信片（如當地造型明信片等）。另外，我想寄明信片到台灣，請也給我 100 日圓的郵票。'
-      },
-      postSend: {
-        title: '📮 請蓋「波上宮風景印」再寄回台灣',
-        jp: 'このハガキを台湾へ送りたいです。「波上宮の風景印（記念消印）」を押してから発送していただけますか？',
-        zh: '我想把這張明信片寄到台灣。請問可以先幫我蓋上「波上宮的風景印（紀念郵戳）」之後再寄出嗎？'
-      },
-      postKeep: {
-        title: '📮 只蓋「風景印」帶回台灣紀念（不寄出）',
-        jp: '記念に持ち帰りたいので、このカードに「風景印」を押していただけますか？（85円以上の切手は貼ってあります）',
-        zh: '我想帶回去作紀念，請問可以幫我在這張卡片上蓋「風景印」嗎？（已經貼好 85 日圓以上的郵票了）'
-      }
-    };
-
-    // ==========================================
-    // 2. 完整採購清單資料結構
-    // ==========================================
-    const shoppingData = [
-      {
-        id: 'hair-morning',
-        badge: '美妝護髮 ①',
-        badgeColor: 'bg-roseSoft text-roseDeep',
-        title: '母女共用：早上防打結順髮噴霧（零油無香・免沖洗）',
-        items: [
-          {
-            id: 'orbis-water',
-            name: 'ORBIS 瞬效護髮噴霧（首選）',
-            jp: 'オルビス トリートメントヘアウォーター',
-            location: 'Main Place 1F 直營櫃',
-            qty: '建議 1 正裝＋2～3 補充包',
-            price: '正裝 180ml ¥990～1,100 ／ 補充包 ¥790～880（超過 ¥1,100 避開）'
-          },
-          {
-            id: 'oshimatsubaki-water',
-            name: '大島椿 山茶花保濕髮妝水',
-            jp: '大島椿 つやつやになるウォーター',
-            location: '白瓶＋鮮黃色噴頭、紅山茶花圖案',
-            qty: '依需求',
-            price: '180ml ¥750～950（超過 ¥1,100 避開）'
-          },
-          {
-            id: 'kose-salon',
-            name: 'KOSE SALON STYLE 護髮保濕噴霧（淡藍色「さらさら」）',
-            jp: 'コーセー サロンスタイル トリートメントシャワー',
-            location: '各大藥妝店',
-            qty: '正裝或補充包',
-            price: '300ml ¥498～600 ／ 補充包 550ml ¥498～530（超過 ¥700 避開）'
-          }
-        ]
-      },
-      {
-        id: 'hair-heat',
-        badge: '美妝護髮 ②',
-        badgeColor: 'bg-sageSoft text-sageDeep',
-        title: '女兒專屬：吹風機前抗熱護髮（防烤黃變咖啡色・免沖洗）',
-        items: [
-          {
-            id: 'orbis-milk',
-            name: 'ORBIS 瞬效護髮美容液（最推給小一女童・水乳狀不失手）',
-            jp: 'オルビス エッセンスインヘアミルク',
-            location: 'Main Place 1F 直營櫃',
-            qty: '建議 1 正裝（140g）＋1～2 補充包',
-            price: '正裝 ¥1,320 ／ 補充包 ¥1,100'
-          },
-          {
-            id: 'oshimatsubaki-oil',
-            name: '大島椿 100% 純天然山茶花油',
-            jp: '大島椿（黃色六角形紙盒）',
-            location: '各大藥妝店（每次 1～2 滴即可）',
-            qty: '帶 1 瓶 40ml 或 60ml',
-            price: '40ml ¥1,100～1,300 ／ 60ml ¥1,500～1,800'
-          }
-        ]
-      },
-      {
-        id: 'kids-makeup',
-        badge: '兒童彩妝 ③',
-        badgeColor: 'bg-champagneSoft text-[#9A743B]',
-        title: '小一女童低敏彩妝 ＆ 溫和卸妝',
-        items: [
-          {
-            id: 'shobido',
-            name: '粧美堂（SHOBIDO）兒童彩妝（認明「石けんで落とせる」肥皂可卸）',
-            jp: '粧美堂 キッズコスメ',
-            location: 'Main Place 1F HANDS 或藥妝店',
-            qty: '單品或禮盒',
-            price: '單品 ¥600～1,300 ／ 禮盒 ¥1,800～3,500'
-          },
-          {
-            id: 'race-small-lady',
-            name: 'RACE（レイス）Small Lady 兒童彩妝組（水溶性可撕指甲油＋溫水可卸）',
-            jp: 'レイス スモールレディ キッズコスメ',
-            location: 'Main Place 1F HANDS / 玩具區',
-            qty: '禮盒組',
-            price: '約 ¥1,500～4,000'
-          },
-          {
-            id: 'etvos',
-            name: 'ETVOS / Naturaglacé 礦物彩妝（100%日本製・母女共用）',
-            jp: 'エトヴォス / ナチュラグラッセ（洗面乳即可卸除）',
-            location: 'Main Place 1F HANDS',
-            qty: '依需求',
-            price: '專櫃價格'
-          },
-          {
-            id: 'cow-milk',
-            name: 'COW 牛乳石鹼 無添加卸妝乳（100%日本製・最溫和首選）',
-            jp: 'カウブランド 無添加メイク落としミルク（白底藍字按壓瓶）',
-            location: '各大藥妝店',
-            qty: '1～2 瓶',
-            price: '划算價 ¥650～850（超過 ¥950 避開）'
-          },
-          {
-            id: 'curel-gel',
-            name: '花王 Curel 珂潤 潤浸保濕輕柔卸妝凝露（日本製）',
-            jp: 'キュレル ジェルメイク落とし（白底藍綠字軟管）',
-            location: '各大藥妝店',
-            qty: '1～2 條',
-            price: '划算價 ¥980～1,100（超過 ¥1,200 避開）'
-          }
-        ]
-      },
-      {
-        id: 'drugstore-supermarket',
-        badge: '藥妝＆超市 ④',
-        badgeColor: 'bg-roseSoft text-roseDeep',
-        title: '藥妝、保養彩妝 ＆ 超市指定採購',
-        items: [
-          { id: 'mentholatum-lip', name: '曼秀雷敦 醫療用修護唇膏 8.5g', jp: 'メンソレータム メディカルリップnc', location: '藥妝店', qty: '依需求', price: '約 ¥651～¥716' },
-          { id: 'taisho-eyedrops', name: '大正製藥 抗菌愛麗絲眼藥水 18支', jp: '大正製薬 アイリスAGガード / 抗菌アイリス', location: '藥妝店', qty: '1 盒', price: '約 ¥634～¥936' },
-          { id: 'kobayashi-stain', name: '小林製藥 隨身去漬濕紙巾 8包', jp: '小林製薬 シミとりーな 携帯用', location: '藥妝店', qty: '1 盒', price: '約 ¥378～¥417' },
-          { id: 'yuwa-tea', name: 'YUWA 100% 杜仲茶 50包', jp: 'ユーワ 100% 杜仲茶', location: '藥妝店', qty: '依需求', price: '約 ¥594～¥1,058' },
-          { id: 'meishoku-eye', name: '明色化粧品 胎盤素美白眼霜 30g', jp: '明色化粧品 プラセホワイター 薬用美白アイクリーム', location: '藥妝店', qty: '依需求', price: '約 ¥870～¥1,010' },
-          { id: 'excel-brow', name: 'excel 3合1眉筆 04紫藤灰', jp: 'エクセル パウダー&ペンシル アイブロウEX PD04', location: '藥妝店 / HANDS', qty: '1～2 支', price: '約 ¥1,595' },
-          { id: 'fancl-mco', name: 'FANCL MCO 納米卸粧液 120ml', jp: 'ファンケル マイルドクレンジングオイル', location: '藥妝店 / 專櫃', qty: '依需求', price: '約 ¥1,870～¥1,980' },
-          { id: 'anessa', name: '安耐曬 金鑽 90ml ／ 敏感肌 60ml', jp: 'アネッサ パーフェクトUV スキンケアミルク', location: '藥妝店', qty: '依需求', price: '金鑽 90ml 約 ¥2,750～3,180 ／ 敏感肌 60ml 約 ¥2,535～3,058' },
-          { id: 'maquillage', name: 'MAQuillAGE 心機精華粉底EX OC10', jp: 'マキアージュ ドラマティックエッセンスリキッド OC10', location: '藥妝店資生堂櫃', qty: '1 瓶', price: '約 ¥3,740' },
-          { id: 'okinawa-salt', name: '超市採購：昆布鹽 ＆ 沖繩特有雪鹽（雪塩）', jp: '昆布塩 ／ 宮古島の雪塩', location: 'Main Place 1F 綜合超市', qty: '各數包', price: '超市標價' }
-        ]
-      },
-      {
-        id: 'shoes-fashion',
-        badge: '服飾＆鞋款 ⑤',
-        badgeColor: 'bg-sageSoft text-sageDeep',
-        title: '服飾、Snoopy 聯名鞋 ＆ 親子襪（Day 5 Main Place 1F～2F 集中買齊）',
-        items: [
-          { id: 'converse-peanuts', name: 'CONVERSE × PEANUTS 日本限定聯名帆布鞋（ALL STAR R ＋ 大童側拉鍊款 15–22cm）', jp: 'CHILD ALL STAR N PEANUTS Z HI（可配母女親子鞋）', location: 'Main Place 2F ABC-MART ＆ 鞋區', qty: '母女親子鞋', price: '門市標價' },
-          { id: 'fila-skechers', name: 'FILA / SKECHERS × PEANUTS 聯名休閒鞋（日本限定史努比小白鞋＆懶人鞋）', jp: 'ABC-MART 日本限定モデル', location: 'Main Place 2F ABC-MART', qty: '依需求', price: '門市標價' },
-          { id: 'kids-sneakers', name: '女童機能運動鞋：ASICS 亞瑟士（SUKU2 系列）、IFME（LIGHT 輕量／CALIN 甜美系列）', jp: 'アシックス スクスク / イフミー', location: 'Main Place 2F 鞋區', qty: '1～2 雙', price: '門市標價' },
-          { id: 'uniqlo-gu', name: 'UNIQLO 內衣、大人 HEATTECH 極暖發熱衣、Pufftech 輕暖外套、GU 芭蕾運動鞋；女童彈性羅紋長褲、家居服與 PEANUTS 聯名大學 T', jp: 'UNIQLO / GU', location: 'Main Place 館內', qty: '全家採購', price: '門市標價' },
-          { id: 'niko-global', name: 'niko and ... / GLOBAL WORK：大人日系寬鬆純棉襯衫、輕量好走平底鞋（ラクッション系列）、女童氣質洋裝', jp: 'ニコアンド / グローバルワーク', location: 'Main Place 館內', qty: '依需求', price: '門市標價' },
-          { id: 'tutuanna-socks', name: 'tutuanna：PEANUTS 史努比聯名短襪／中筒襪（可配親子襪）', jp: 'チュチュアンナ スヌーピー靴下', location: 'Main Place 館內', qty: '3 雙一組', price: '3 雙約 ¥1,100' }
-        ]
-      },
-      {
-        id: 'snoopy-tableware-souvenirs',
-        badge: 'Snoopy餐具＆紀念品 ⑥',
-        badgeColor: 'bg-champagneSoft text-[#9A743B]',
-        title: '日本限定 Snoopy 餐具 ＆ 沖繩限定紀念品',
-        items: [
-          { id: 'surf-shop-cups', name: 'SNOOPY\'S SURF SHOP 沖繩店限定杯盤（曬黑衝浪史努比、OKINAWA / HAISAI 馬克杯、玻璃杯、隨行杯）', jp: 'Day 2 浮島通（那霸市松尾 2-3-13，無退稅）', location: '浮島通（平日 12:00–20:00）', qty: '杯盤、玩偶吊飾、親子T恤、海灘拖鞋', price: '注意：玻璃杯請隨身手提上機' },
-          { id: 'mino-ware', name: '100% 日本製美濃燒陶瓷餐具（認明「山加商店 YAMAKA」與「金正陶器」）', jp: '和風豆皿 5 入木盒組、輕量深盤（21cm）、角色立體尾柄不鏽鋼湯匙叉子', location: 'Main Place 1F HANDS 餐廚區', qty: '可微波、洗碗機', price: '注意：陶瓷碗盤請隨身手提上機' },
-          { id: 'skater-kids', name: '日本製兒童開學餐具：Skater / OSK 抗菌銀離子（Ag+）滑蓋式三合一餐具組、輕量直飲水壺與便當盒', jp: 'スケーター / オーエスケー 抗菌食洗機対応', location: 'Main Place 1F 綜合超市', qty: 'BOBO 開學用品', price: '超市標價' },
-          { id: 'naminoue-omamori', name: '波上宮「書包御守（ランドセル守）」＆ 護國寺健康交通御守', jp: 'Day 3 早上 9～11 點前往（僅收日幣現金、無退稅）', location: '波上宮＆護國寺（每人限購 10 個）', qty: '最多 10 個', price: '書包御守 1 個 ¥1,000' },
-          { id: 'koko-souvenirs', name: '國際通＆機場伴手禮：SuiSavon 首里石鹼、鹽屋雪鹽餅乾、八島黑糖、Coconut Glen’s 焦糖烤椰子脆片、35 COFFEE', jp: 'Day 2 國際通 / Day 3 美國村 / Day 6 機場', location: '沿途伴手禮店', qty: '依需求', price: '門市標價' }
-        ]
-      }
-    ];
-
-    // ==========================================
-    // 3. 狀態管理與 localStorage 勾選儲存
-    // ==========================================
-    const STORAGE_KEY = 'okinawa_xmas_2026_checked_v1';
-    let checkedState = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
-    let currentModalText = '';
-
-    function renderShoppingList() {
-      const container = document.getElementById('shopping-categories-container');
-      container.innerHTML = '';
-
-      shoppingData.forEach(cat => {
-        const card = document.createElement('div');
-        card.className = 'bg-white/95 rounded-3xl p-5 sm:p-7 border border-oatmealDark shadow-card';
-
-        let itemsHtml = cat.items.map(item => {
-          const isChecked = !!checkedState[item.id];
-          return `
-            <label class="block cursor-pointer group">
-              <input type="checkbox" class="custom-checkbox hidden" ${isChecked ? 'checked' : ''} onchange="toggleItem('${item.id}')">
-              <div class="p-3.5 sm:p-4 rounded-2xl border border-oatmealDark/80 bg-cream/60 group-hover:bg-oatmeal/40 transition flex items-start gap-3.5">
-                <div class="check-circle w-6 h-6 rounded-full border-2 border-sage/60 bg-white flex items-center justify-center shrink-0 mt-0.5 transition-all">
-                  <svg class="check-icon w-3.5 h-3.5 text-white opacity-0 transform scale-50 transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
-                  </svg>
-                </div>
-                <div class="flex-1 min-w-0">
-                  <div class="item-title font-rounded font-bold text-cocoa text-sm sm:text-base leading-snug transition">
-                    ${item.name}
-                  </div>
-                  <div class="text-xs text-cocoaLight mt-1 font-medium">
-                    🇯🇵 ${item.jp}
-                  </div>
-                  <div class="flex flex-wrap gap-1.5 mt-2">
-                    <span class="inline-block px-2.5 py-0.5 rounded-lg bg-white border border-oatmealDark text-[11px] sm:text-xs text-cocoaLight">
-                      📍 ${item.location}
-                    </span>
-                    <span class="inline-block px-2.5 py-0.5 rounded-lg bg-sageSoft/70 text-[11px] sm:text-xs text-sageDeep font-medium">
-                      📦 ${item.qty}
-                    </span>
-                    <span class="inline-block px-2.5 py-0.5 rounded-lg bg-roseSoft/70 text-[11px] sm:text-xs text-roseDeep font-bold">
-                      💴 ${item.price}
-                    </span>
-                  </div>
-                </div>
-              </div>
-            </label>
-          `;
-        }).join('');
-
-        card.innerHTML = `
-          <div class="flex items-center gap-2.5 pb-3.5 mb-4 border-b border-oatmeal">
-            <span class="px-3 py-1 rounded-full text-xs font-bold ${cat.badgeColor} shrink-0">${cat.badge}</span>
-            <h3 class="font-rounded text-base sm:text-lg font-bold text-cocoa">${cat.title}</h3>
-          </div>
-          <div class="space-y-3">
-            ${itemsHtml}
-          </div>
-        `;
-        container.appendChild(card);
-      });
-
-      updateProgress();
-    }
-
-    function toggleItem(id) {
-      checkedState[id] = !checkedState[id];
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(checkedState));
-      updateProgress();
-    }
-
-    function updateProgress() {
-      let total = 0;
-      let checkedCount = 0;
-      shoppingData.forEach(cat => {
-        cat.items.forEach(item => {
-          total++;
-          if (checkedState[item.id]) checkedCount++;
-        });
-      });
-
-      const pct = total === 0 ? 0 : Math.round((checkedCount / total) * 100);
-      document.getElementById('progress-text').textContent = `已完成 ${checkedCount} / ${total} 項`;
-      document.getElementById('progress-bar').style.width = `${pct}%`;
-      document.getElementById('nav-progress-badge').textContent = `${pct}%`;
-    }
-
-    function resetChecklist() {
-      checkedState = {};
-      localStorage.removeItem(STORAGE_KEY);
-      renderShoppingList();
-      showToast('已重設所有採購勾選狀態');
-    }
-
-    // ==========================================
-    // 4. 分頁切換與行程天數篩選
-    // ==========================================
-    function switchTab(tabName) {
-      // 隱藏所有區塊
-      document.querySelectorAll('.tab-section').forEach(sec => sec.classList.add('hidden'));
-      // 顯示目標區塊
-      document.getElementById(`section-${tabName}`).classList.remove('hidden');
-
-      // 更新導覽按鈕樣式
-      document.querySelectorAll('.tab-btn').forEach(btn => {
-        btn.classList.remove('bg-roseDust', 'text-white', 'shadow-sm');
-        btn.classList.add('text-cocoaLight', 'hover:bg-oatmeal/70');
-      });
-      const activeBtn = document.getElementById(`tab-${tabName}`);
-      activeBtn.classList.remove('text-cocoaLight', 'hover:bg-oatmeal/70');
-      activeBtn.classList.add('bg-roseDust', 'text-white', 'shadow-sm');
-
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
-    function filterDay(day) {
-      document.querySelectorAll('.day-filter-btn').forEach(btn => {
-        if (btn.dataset.day === day) {
-          btn.classList.remove('bg-oatmeal/70', 'text-cocoaLight');
-          btn.classList.add('bg-sage', 'text-white');
-        } else {
-          btn.classList.remove('bg-sage', 'text-white');
-          btn.classList.add('bg-oatmeal/70', 'text-cocoaLight');
-        }
-      });
-
-      document.querySelectorAll('.day-card').forEach(card => {
-        if (day === 'all' || card.dataset.day === day) {
-          card.classList.remove('hidden');
-        } else {
-          card.classList.add('hidden');
-        }
-      });
-    }
-
-    // ==========================================
-    // 5. 全螢幕大字日文卡 Modal ＆ 剪貼簿複製
-    // ==========================================
-    function openModal(key) {
-      const data = jpTexts[key];
-      if (!data) return;
-      currentModalText = data.jp;
-      document.getElementById('modal-title').textContent = data.title;
-      document.getElementById('modal-jp-text').textContent = data.jp;
-      document.getElementById('modal-zh-text').textContent = data.zh;
-      document.getElementById('fullscreen-modal').classList.remove('hidden');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeModal() {
-      document.getElementById('fullscreen-modal').classList.add('hidden');
-      document.body.style.overflow = '';
-    }
-
-    function copyModalText() {
-      copyText(currentModalText, '已複製日文卡內容');
-    }
-
-    // 相容 iFrame 的安全複製函式
-    function copyText(text, msg = '已複製到剪貼簿') {
-      const textArea = document.createElement('textarea');
-      textArea.value = text;
-      textArea.style.position = 'fixed';
-      textArea.style.left = '-9999px';
-      document.body.appendChild(textArea);
-      textArea.select();
-      try {
-        document.execCommand('copy');
-        showToast(msg);
-      } catch (err) {
-        showToast('請長按文字手動複製');
-      }
-      document.body.removeChild(textArea);
-    }
-
-    let toastTimer;
-    function showToast(message) {
-      const toast = document.getElementById('toast');
-      document.getElementById('toast-message').textContent = message;
-      toast.classList.remove('opacity-0', '-translate-y-3');
-      toast.classList.add('opacity-100', 'translate-y-0');
-
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => {
-        toast.classList.remove('opacity-100', 'translate-y-0');
-        toast.classList.add('opacity-0', '-translate-y-3');
-      }, 2400);
-    }
-
-    // ==========================================
-    // 6. 背景飄落柔和聖誕微雪粒子動畫 (Canvas)
-    // ==========================================
-    function initSnowfall() {
-      const canvas = document.getElementById('snow-canvas');
-      const ctx = canvas.getContext('2d');
-      let width = (canvas.width = window.innerWidth);
-      let height = (canvas.height = window.innerHeight);
-
-      window.addEventListener('resize', () => {
-        width = canvas.width = window.innerWidth;
-        height = canvas.height = window.innerHeight;
-      });
-
-      const flakeCount = Math.min(45, Math.floor(width / 25));
-      const flakes = Array.from({ length: flakeCount }, () => ({
-        x: Math.random() * width,
-        y: Math.random() * height,
-        r: Math.random() * 2.8 + 1.2,
-        speedY: Math.random() * 0.55 + 0.25,
-        speedX: Math.random() * 0.4 - 0.2,
-        opacity: Math.random() * 0.55 + 0.25,
-        tint: Math.random() > 0.7 ? '216, 138, 138' : '255, 255, 255' // 偶爾點綴極淡玫瑰金雪粒
-      }));
-
-      function draw() {
-        ctx.clearRect(0, 0, width, height);
-        flakes.forEach(f => {
-          ctx.beginPath();
-          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(${f.tint}, ${f.opacity})`;
-          ctx.fill();
-
-          f.y += f.speedY;
-          f.x += f.speedX + Math.sin(f.y * 0.01) * 0.15;
-
-          if (f.y > height) {
-            f.y = -5;
-            f.x = Math.random() * width;
-          }
-          if (f.x > width) f.x = 0;
-          if (f.x < 0) f.x = width;
-        });
-        requestAnimationFrame(draw);
-      }
-      draw();
-    }
-
-    // 初始化啟動
-    window.onload = function () {
-      initSnowfall();
-      renderShoppingList();
-    };
-  </script>
-</body>
-</html>
+            <span class="px-2 py-0.5 rounded-lg bg-roseSoft text-roseDeep text-xs font-bold mt-1 shrink-
