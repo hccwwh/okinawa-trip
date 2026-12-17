@@ -6,257 +6,346 @@
   <title>沖繩 6 天 5 晚親子聖誕之旅（2026/12/17–12/22）</title>
   <style>
     :root {
-      --bg: #f4f7fb;
-      --card: #ffffff;
-      --primary: #1b365d;
-      --primary-light: #e8eef6;
-      --accent: #c0392b;
-      --accent-soft: #fdf2f0;
-      --gold: #b8860b;
-      --text: #2c3e50;
-      --muted: #64748b;
-      --border: #e2e8f0;
-      --radius: 14px;
+      --bg: #f6f1e9;
+      --bg-pattern: radial-gradient(rgba(184, 147, 82, 0.10) 1px, transparent 1px);
+      --card: #fffdf9;
+      --evergreen: #1e3a32;
+      --evergreen-mid: #2c5247;
+      --evergreen-soft: #eaf0ed;
+      --burgundy: #7a2326;
+      --burgundy-soft: #f9eded;
+      --gold: #b89352;
+      --gold-light: #e7d8bc;
+      --gold-soft: #f8f2e6;
+      --ink: #2a241f;
+      --muted: #6e6357;
+      --border: #e5dccb;
+      --shadow: 0 8px 24px rgba(30, 58, 50, 0.08);
+      --radius: 18px;
     }
+
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
     body {
       margin: 0;
-      padding: 0 0 80px 0;
+      padding: 0 0 84px 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
+      background-color: var(--bg);
+      background-image: var(--bg-pattern);
+      background-size: 20px 20px;
+      color: var(--ink);
+      line-height: 1.65;
     }
+
+    /* 北歐聖誕歐風頁首 */
     header {
-      background: linear-gradient(135deg, #1b365d 0%, #2c5282 100%);
-      color: #fff;
-      padding: 20px 16px 18px;
+      background:
+        radial-gradient(circle at 18% 20%, rgba(231, 216, 188, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 85% 15%, rgba(184, 147, 82, 0.18) 0%, transparent 40%),
+        linear-gradient(155deg, #1b342d 0%, #24453c 55%, #162a24 100%);
+      color: #fffdf9;
+      padding: 28px 18px 24px;
       text-align: center;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+      position: relative;
+      border-bottom: 3px solid var(--gold);
+      box-shadow: 0 6px 20px rgba(22, 42, 36, 0.22);
     }
+
     .badge {
       display: inline-block;
-      background: rgba(255,255,255,0.18);
-      padding: 4px 12px;
+      background: rgba(184, 147, 82, 0.18);
+      border: 1px solid rgba(231, 216, 188, 0.55);
+      color: #f4e8d1;
+      padding: 4px 14px;
       border-radius: 999px;
-      font-size: 12px;
-      letter-spacing: 0.5px;
-      margin-bottom: 8px;
+      font-size: 11px;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
     }
+
     header h1 {
       margin: 0 0 6px;
-      font-size: 20px;
+      font-family: "Georgia", "Noto Serif TC", "PMingLiU", "Songti TC", serif;
+      font-size: 23px;
       font-weight: 700;
+      letter-spacing: 1px;
+      color: #fffaf0;
     }
-    header p {
+
+    .header-sub {
       margin: 0;
       font-size: 13px;
-      opacity: 0.9;
+      color: #e7dfd1;
+      letter-spacing: 0.4px;
     }
+
+    .ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 12px auto 14px;
+      max-width: 240px;
+      color: var(--gold-light);
+      font-size: 12px;
+    }
+    .ornament::before, .ornament::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(231,216,188,0.65), transparent);
+    }
+
     .family-bar {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
       max-width: 720px;
-      margin: 14px auto 0;
+      margin: 0 auto;
       text-align: left;
     }
     .family-item {
-      background: rgba(255,255,255,0.12);
-      border: 1px solid rgba(255,255,255,0.2);
-      border-radius: 10px;
-      padding: 8px 10px;
-      font-size: 12px;
+      background: rgba(255, 253, 249, 0.10);
+      border: 1px solid rgba(231, 216, 188, 0.35);
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 12.5px;
+      backdrop-filter: blur(4px);
     }
     .family-item strong {
       display: block;
       font-size: 11px;
-      opacity: 0.85;
+      color: #f0e0c0;
       margin-bottom: 2px;
+      letter-spacing: 0.3px;
     }
+
+    /* 分頁導覽列 */
     .tabs {
       position: sticky;
       top: 0;
       z-index: 50;
-      background: #fff;
+      background: rgba(255, 253, 249, 0.96);
+      backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border);
       display: flex;
       justify-content: center;
-      gap: 4px;
-      padding: 8px 6px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+      gap: 5px;
+      padding: 10px 8px;
+      box-shadow: 0 4px 12px rgba(30, 58, 50, 0.06);
       overflow-x: auto;
     }
     .tab-btn {
       appearance: none;
-      border: none;
+      border: 1px solid transparent;
       background: transparent;
       color: var(--muted);
       font-size: 13px;
       font-weight: 600;
-      padding: 8px 10px;
-      border-radius: 10px;
+      padding: 8px 12px;
+      border-radius: 999px;
       cursor: pointer;
       white-space: nowrap;
-      transition: all 0.15s ease;
+      transition: all 0.18s ease;
     }
     .tab-btn.active {
-      background: var(--primary);
-      color: #fff;
+      background: var(--evergreen);
+      color: #fffaf0;
+      border-color: var(--gold);
+      box-shadow: 0 2px 8px rgba(30, 58, 50, 0.22);
     }
+
     .container {
-      max-width: 720px;
+      max-width: 740px;
       margin: 0 auto;
-      padding: 14px 12px;
+      padding: 16px 14px;
     }
     .tab-panel { display: none; }
     .tab-panel.active { display: block; }
+
+    /* 歐風卡片 */
     .card {
       background: var(--card);
       border-radius: var(--radius);
-      padding: 16px;
-      margin-bottom: 14px;
-      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.06);
+      padding: 18px;
+      margin-bottom: 16px;
       border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    .card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--evergreen), var(--gold), var(--burgundy));
     }
     .card h2 {
-      margin: 0 0 10px;
-      font-size: 17px;
-      color: var(--primary);
+      margin: 2px 0 12px;
+      font-family: "Georgia", "Noto Serif TC", "PMingLiU", serif;
+      font-size: 18px;
+      color: var(--evergreen);
       display: flex;
       align-items: center;
+      flex-wrap: wrap;
       gap: 6px;
+      border-bottom: 1px solid var(--gold-soft);
+      padding-bottom: 8px;
     }
     .card h3 {
       margin: 12px 0 6px;
       font-size: 15px;
-      color: var(--text);
+      color: var(--burgundy);
     }
+
     .pill {
       display: inline-block;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", sans-serif;
       font-size: 11px;
       font-weight: 600;
-      padding: 2px 8px;
+      padding: 3px 10px;
       border-radius: 999px;
-      background: var(--primary-light);
-      color: var(--primary);
+      background: var(--gold-soft);
+      color: #7c5f28;
+      border: 1px solid var(--gold-light);
       margin-left: auto;
     }
     .pill.red {
-      background: var(--accent-soft);
-      color: var(--accent);
+      background: var(--burgundy-soft);
+      color: var(--burgundy);
+      border-color: #e4c4c5;
     }
+
     .info-row {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      padding: 8px 0;
+      padding: 9px 0;
       border-bottom: 1px dashed var(--border);
       font-size: 14px;
+      gap: 10px;
     }
     .info-row:last-child { border-bottom: none; }
-    .info-label { color: var(--muted); min-width: 82px; font-size: 13px; }
-    .info-val { flex: 1; font-weight: 500; text-align: right; }
+    .info-label { color: var(--muted); min-width: 86px; font-size: 13px; }
+    .info-val { flex: 1; font-weight: 500; text-align: right; color: var(--ink); }
+
     .btn-copy {
       appearance: none;
-      border: 1px solid var(--primary);
-      background: #fff;
-      color: var(--primary);
-      border-radius: 8px;
-      padding: 4px 10px;
+      border: 1px solid var(--gold);
+      background: var(--gold-soft);
+      color: #6f5422;
+      border-radius: 999px;
+      padding: 4px 12px;
       font-size: 12px;
       font-weight: 600;
       cursor: pointer;
       margin-left: 6px;
     }
-    .btn-copy:active { background: var(--primary-light); }
+    .btn-copy:active { background: var(--gold-light); }
+
+    /* 天數篩選膠囊 */
     .day-filters {
       display: flex;
-      gap: 6px;
+      gap: 7px;
       overflow-x: auto;
-      padding-bottom: 8px;
-      margin-bottom: 8px;
+      padding-bottom: 10px;
+      margin-bottom: 6px;
     }
     .day-chip {
       appearance: none;
       border: 1px solid var(--border);
-      background: #fff;
-      color: var(--text);
+      background: var(--card);
+      color: var(--muted);
       border-radius: 999px;
-      padding: 6px 12px;
-      font-size: 12px;
+      padding: 6px 14px;
+      font-size: 12.5px;
       font-weight: 600;
       cursor: pointer;
       white-space: nowrap;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
     }
     .day-chip.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #fff;
+      background: var(--burgundy);
+      border-color: var(--burgundy);
+      color: #fffaf0;
     }
+
     .timeline-item {
-      padding-left: 12px;
-      border-left: 3px solid var(--primary-light);
-      margin: 10px 0;
+      padding-left: 14px;
+      border-left: 2.5px solid var(--gold);
+      margin: 12px 0;
       font-size: 14px;
     }
-    .timeline-item strong { color: var(--primary); }
+    .timeline-item strong { color: var(--evergreen); }
+
     .note-box {
-      background: #fffbeb;
-      border: 1px solid #fde68a;
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-light);
+      border-left: 4px solid var(--gold);
       border-radius: 10px;
-      padding: 10px 12px;
+      padding: 11px 13px;
       font-size: 13px;
-      margin-top: 10px;
+      color: #574523;
+      margin-top: 12px;
     }
+
+    /* 日文卡 */
     .jp-card {
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px;
-      margin-bottom: 12px;
-      background: #fafcff;
+      border-radius: 14px;
+      padding: 15px;
+      margin-bottom: 14px;
+      background: #faf6ee;
     }
     .jp-title {
       font-size: 14px;
       font-weight: 700;
-      color: var(--primary);
-      margin-bottom: 6px;
+      color: var(--burgundy);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
     }
     .jp-text {
       font-size: 17px;
       font-weight: 600;
-      color: #111827;
-      line-height: 1.5;
-      background: #fff;
-      padding: 10px 12px;
-      border-radius: 8px;
-      border: 1px solid #e2e8f0;
-      margin-bottom: 6px;
+      color: #1f1a16;
+      line-height: 1.55;
+      background: #fffdf9;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--gold-light);
+      margin-bottom: 8px;
     }
     .zh-text {
       font-size: 13px;
       color: var(--muted);
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
+
+    /* 採購清單進度條 */
     .progress-wrap {
-      background: #e2e8f0;
+      background: #e9e2d5;
       border-radius: 999px;
       height: 10px;
       overflow: hidden;
-      margin: 8px 0 12px;
+      margin: 8px 0 14px;
+      border: 1px solid #dfd4c2;
     }
     .progress-bar {
       height: 100%;
       width: 0%;
-      background: var(--primary);
-      transition: width 0.2s ease;
+      background: linear-gradient(90deg, var(--evergreen), var(--gold));
+      transition: width 0.25s ease;
     }
     .check-item {
       display: flex;
       align-items: flex-start;
       gap: 10px;
-      padding: 9px 0;
-      border-bottom: 1px solid #f1f5f9;
+      padding: 10px 0;
+      border-bottom: 1px solid #f0e8da;
       font-size: 14px;
       cursor: pointer;
     }
@@ -265,31 +354,41 @@
       width: 18px;
       height: 18px;
       margin-top: 2px;
-      accent-color: var(--primary);
+      accent-color: var(--evergreen);
       flex-shrink: 0;
     }
     .check-item.done span {
       text-decoration: line-through;
-      color: var(--muted);
+      color: #9b9082;
     }
+
     .toast {
       position: fixed;
       bottom: 24px;
       left: 50%;
       transform: translateX(-50%);
-      background: rgba(17, 24, 39, 0.92);
-      color: #fff;
-      padding: 10px 18px;
+      background: rgba(30, 58, 50, 0.95);
+      color: #fffaf0;
+      border: 1px solid var(--gold);
+      padding: 10px 20px;
       border-radius: 999px;
       font-size: 13px;
       opacity: 0;
       pointer-events: none;
       transition: opacity 0.2s ease;
       z-index: 100;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.2);
     }
     .toast.show { opacity: 1; }
+
     ul { padding-left: 18px; margin: 6px 0; }
-    li { margin-bottom: 4px; font-size: 14px; }
+    li { margin-bottom: 5px; font-size: 14px; }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      padding: 8px 16px 0;
+    }
   </style>
 </head>
 <body>
@@ -297,7 +396,8 @@
 <header>
   <div class="badge">❄️ Nordic Winter &amp; Okinawa • 2026 冬季親子聖誕手冊</div>
   <h1>沖繩 6 天 5 晚親子聖誕之旅</h1>
-  <p>2026/12/17（四）– 12/22（二）｜慢步調單軌與公車漫遊</p>
+  <p class="header-sub">2026/12/17（四）– 12/22（二）｜慢步調單軌與公車漫遊</p>
+  <div class="ornament">✦ ❄ ✦</div>
   <div class="family-bar">
     <div class="family-item">
       <strong>🎄 溫馨旅伴成員（3 大 1 小）</strong>
@@ -558,6 +658,8 @@
   </section>
 
 </main>
+
+<footer>❄️ 2026 Okinawa Winter Family Trip • UNA / CHEN*2</footer>
 
 <div id="toast" class="toast">已複製到剪貼簿</div>
 
